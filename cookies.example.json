@@ -1,0 +1,28 @@
+[
+  {
+    "domain": ".epicgames.com",
+    "expirationDate": 0,
+    "hostOnly": false,
+    "httpOnly": true,
+    "name": "EPIC_SESSION_EXAMPLE",
+    "path": "/",
+    "sameSite": "no_restriction",
+    "secure": true,
+    "session": false,
+    "storeId": "0",
+    "value": "REPLACE_WITH_EXPORT_FROM_YOUR_BROWSER"
+  },
+  {
+    "domain": "store.epicgames.com",
+    "expirationDate": 0,
+    "hostOnly": true,
+    "httpOnly": false,
+    "name": "EPIC_LOCALE_EXAMPLE",
+    "path": "/",
+    "sameSite": "lax",
+    "secure": true,
+    "session": true,
+    "storeId": "0",
+    "value": "REPLACE_WITH_EXPORT_FROM_YOUR_BROWSER"
+  }
+]

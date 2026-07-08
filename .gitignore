@@ -1,0 +1,12 @@
+# Secrets — never commit
+cookies.json
+epic-cookies.json
+**/secrets/
+*.cookies.json
+.env
+.hermes/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
