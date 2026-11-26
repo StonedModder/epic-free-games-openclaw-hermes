@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=epic-free-games-openclaw-hermes">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  OpenAI-compatible models for agents, with fewer refusals. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=epic-free-games-openclaw-hermes"><strong>UnleashedAPI</strong></a> — free to start.
+</p>
+
 # Epic free games × OpenClaw / Hermes
 
 Public **agent skill** and **Obsidian documentation** for Epic Games Store **weekly free games**: [HowLongToBeat](https://howlongtobeat.com) links, library checks, and **automatic free redemption** (no paid checkout).
